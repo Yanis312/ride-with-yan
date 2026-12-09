@@ -16,7 +16,7 @@ dependencies:
   intl: ^0.20.3
   video_player: ^2.14.1
   qr_flutter: ^4.1.0
-  flutter_map: ^8.3.2
+  flutter_map: ^8.4.0
   latlong2: ^0.10.1
   youtube_player_iframe: ^6.0.2
   http: ^1.6.0
